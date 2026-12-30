@@ -66,7 +66,7 @@
         "test:coverage": "XDEBUG_MODE=coverage phpunit --colors=always --coverage-html .build/coverage --coverage-text",
         "test:coverage:ci": "XDEBUG_MODE=coverage phpunit --colors=always --coverage-text --coverage-html .build/coverage",
         "infection": "infection --threads=4 --ansi",
-        "analyse": "phpstan analyse --ansi src tests",
+        "analyse": "phpstan analyse --ansi --memory-limit=512M src tests",
         "cs-check": "phpcs --standard=PSR12 --colors src tests",
         "cs-fix": "phpcbf --standard=PSR12 --colors src tests",
         "check": [

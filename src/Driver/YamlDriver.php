@@ -867,7 +867,7 @@ final class YamlDriver implements DriverInterface
         if (\preg_match('/^[0-9a-fA-F]{' . $length . '}$/', $hex)) {
             $codePoint = \intval($hex, 16);
 
-            if ($codePoint <= 0x10FFFF) {
+            if ($codePoint >= 0 && $codePoint <= 0x10FFFF) {
                 if ($codePoint < 0x80) {
                     return \chr($codePoint);
                 }
